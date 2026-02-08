@@ -1,3 +1,5 @@
+This is one of my assignments for PFE2
+
 # COMPS III: Assignment #2 - `Person` Class
 
 ## Instructions
